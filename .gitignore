@@ -1,0 +1,17 @@
+Dhrystone_AutoHSM_M55/
+Dhrystone_DM_M55/
+Dhrystone_M55_0/
+Dhrystone_R52P_SS_0/
+Dhrystone_ROT_M55/
+Dhrystone_ROT_M55_Minimal/
+IPC_A720_R52P_SS_0/
+IPC_SimProbe/
+Mini_AArch64_Linux/
+PlatformTestAArch32_M55_0/
+PlatformTestAArch32_SS0_Core0/
+PlatformTest_A720/
+SystemTest_C7x_0_TDA4/
+SystemTest_C7x_0_TDA5/
+rb_vpcfg/
+shared/
+tda54-vdk-linux/
